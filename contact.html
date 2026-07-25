@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admissions &amp; Contact | Garfield Recovery House</title>
+<meta name="description" content="Contact Garfield Recovery House admissions to check availability at our sober living homes in Phoenix, Chandler, Gilbert, and Mesa, Arizona.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="top-banner">
+  Need help today? Call <a href="tel:14802264405">(480) 226-4405</a> — admissions available now.
+</div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">GR</span>
+      <span class="brand-text">
+        <strong>Garfield Recovery House</strong>
+        <span>Sober Living · Arizona</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="houses.html">Our Homes</a></li>
+        <li><a href="contact.html">Admissions &amp; Contact</a></li>
+        <li class="nav-cta"><a href="contact.html" class="btn btn-secondary">Get Started</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Admissions &amp; Contact</span>
+    <h1>Let's find the right home for the next step.</h1>
+    <p>Reach out by phone, email, or the form below. Our admissions team will follow up to talk through availability, house fit, and move-in steps.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How It Works</span>
+      <h2>Our admissions process</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>Reach Out</h3>
+        <p>Call, email, or submit the contact form with a bit of background on the situation.</p>
+      </div>
+      <div class="step">
+        <h3>Screening Call</h3>
+        <p>Admissions will ask a few questions about current sobriety, background, and needs to make sure the home is a safe, appropriate fit.</p>
+      </div>
+      <div class="step">
+        <h3>House Match</h3>
+        <p>We match you or your loved one to the home with current availability and the best fit.</p>
+      </div>
+      <div class="step">
+        <h3>Move-In</h3>
+        <p>On move-in day, residents complete intake paperwork, get an orientation to house rules, and settle into their furnished room.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container contact-wrap">
+    <div>
+      <div class="contact-info-card">
+        <h3>Contact Admissions</h3>
+        <div class="row">
+          <div class="icon">📞</div>
+          <div>
+            <strong>Phone</strong><br>
+            <a href="tel:14802264405">(480) 226-4405</a>
+          </div>
+        </div>
+        <div class="row">
+          <div class="icon">✉️</div>
+          <div>
+            <strong>Email</strong><br>
+            <a href="mailto:geraldwatson@lifelinepcs.com">geraldwatson@lifelinepcs.com</a>
+          </div>
+        </div>
+        <div class="row">
+          <div class="icon">🙋</div>
+          <div>
+            <strong>Admissions Contact</strong><br>
+            Gerald Watson
+          </div>
+        </div>
+        <div class="row">
+          <div class="icon">🏠</div>
+          <div>
+            <strong>Locations</strong><br>
+            Phoenix &middot; Chandler &middot; Gilbert &middot; Mesa, AZ
+          </div>
+        </div>
+      </div>
+
+      <div class="crisis-box">
+        <h3>In crisis right now?</h3>
+        <p style="margin-bottom:0;">If this is a medical emergency, call 911. For 24/7 substance use and mental health crisis support, call or text <strong>988</strong> (Suicide &amp; Crisis Lifeline).</p>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contact-form" action="https://formspree.io/geraldwatson@lifelinepcs.com" method="POST">
+      <h3>Send a Message</h3>
+      <input type="hidden" name="_subject" value="New inquiry from Garfield Recovery House website">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="relationship">I'm reaching out as a...</label>
+      <select id="relationship" name="relationship">
+        <option>Prospective resident</option>
+        <option>Family member</option>
+        <option>Referral / treatment provider</option>
+        <option>Other</option>
+      </select>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="house">Preferred Location</label>
+      <select id="house" name="house">
+        <option>No preference</option>
+        <option>Garfield House — Phoenix</option>
+        <option>Villas House — Chandler</option>
+        <option>Sparrow House — Chandler</option>
+        <option>Merrill House — Gilbert</option>
+        <option>Ingram House — Mesa</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Tell us a bit about your situation and timeline..."></textarea>
+
+      <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+      <p class="form-note" id="form-status" style="display:none; margin-top:14px;"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Garfield Recovery House</h4>
+        <p>Structured sober living homes across the Phoenix metro area — Phoenix, Chandler, Gilbert, and Mesa, Arizona.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="houses.html">Our Homes</a></li>
+          <li><a href="contact.html">Admissions &amp; Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Gerald Watson, Admissions</li>
+          <li><a href="tel:14802264405">(480) 226-4405</a></li>
+          <li><a href="mailto:geraldwatson@lifelinepcs.com">geraldwatson@lifelinepcs.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="current-year"></span> Garfield Recovery House, LLC. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
