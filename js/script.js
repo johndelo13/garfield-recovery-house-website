@@ -14,9 +14,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Highlight the current page in the nav
   var links = document.querySelectorAll("nav.main-nav a");
-  var current = window.location.pathname.split("/").pop() || "index.html";
+  var current = window.location.pathname.replace(/^\/|\/$/g, "");
   links.forEach(function (link) {
-    var href = link.getAttribute("href");
+    var href = link.getAttribute("href").replace(/^\/|\/$/g, "");
     if (href === current) {
       link.classList.add("active");
     }
