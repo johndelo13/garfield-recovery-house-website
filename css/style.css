@@ -564,7 +564,7 @@ footer.site-footer {
 }
 footer.site-footer .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
   gap: 32px;
   margin-bottom: 32px;
 }
@@ -582,4 +582,14 @@ footer.site-footer li { margin-bottom: 10px; }
 }
 @media (max-width: 780px) {
   footer.site-footer .footer-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Portal login button (header, light background) ---------- */
+.portal-btn {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+.portal-btn:hover {
+  background: var(--color-primary);
+  color: #fff;
 }
